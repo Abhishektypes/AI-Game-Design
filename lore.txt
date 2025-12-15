@@ -1,0 +1,10 @@
+Game Universe: Kingdoms of Aethelgard.
+History: The Kingdom was founded 500 years ago after the Great Dragon War. The capital city is Ironhold.
+Magic System: Magic is drawn from "Starlight Crystals". Using too much magic causes "Crystal Burn", turning skin into stone.
+Locations:
+- The Whispering Woods: A forest inhabited by giant spiders and corrupt druids.
+- Ironhold: The capital city, known for its high stone walls and steel smiths.
+- The Sunken Spire: An underwater ruin containing ancient artifacts.
+Creatures:
+- Glow-Spiders: Spiders that emit blue light and trap travelers.
+- Stone Golems: Guardians of the old world, neutral but dangerous.
